@@ -2,6 +2,8 @@
 
 Warms your room a little by putting load on your CPU, GPU or both, while watching their temperatures.
 
+![App while heating](screenshot.png)
+
 ## Disclaimer
 
 This program deliberately puts heavy load on your computer to make heat. That can cause overheating, crashes, data loss, hardware damage, extra wear and higher electricity bills, and its safety cut-offs may fail.
